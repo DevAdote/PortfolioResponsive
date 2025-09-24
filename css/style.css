@@ -18,6 +18,8 @@
 
 body{
     background-color: var(--bg-color);
+    color: var(--text-color);
+    overflow-x: hidden;
 }
 
 header{
@@ -28,16 +30,16 @@ header{
     top: 0;
     right: 0;
     width: 100%;
-    padding: 30px 8%;
+    padding: 32px 10%;
     position: fixed;
-    transition: all .55s ease;
+    transition: all .45s ease;
     z-index: 1000;
 }
 
 .logo{
     color: var(--text-color);
-    font-size: 1.8rem;
-    font-weight: bold;
+    font-size: 41px;
+    font-weight: 600;
 }
 
 .logo span{
@@ -49,12 +51,12 @@ header{
 }
 
 .navlist a{
+    font-size: var(--p-font);
     color: var(--text-color);
-    font-size: var(--text-color);
-    margin: 0 30px;
+    margin: 0 25px;
     display: inline-block;
-    font-weight: 400;
-    transition: all .6s ease;
+    font-weight: 500;
+    transition: all ease .50s;
 }
 
 .navlist a:hover{
@@ -63,30 +65,84 @@ header{
     cursor: pointer;
 }
 
-.connecte{
-    color: var(--text-color);
+.navlist a.active{
+    color: var(--main-color);
+}
+
+.menu-button{
     transition: all .6s ease;
-    border: 0.5px solid transparent;
-    border-radius: 50px;
-    padding: 10px 15px;
-    display: inline-block;
-    background: rgba(108, 108, 110, 0.2);
-    box-shadow: 1px 12px 15px 20px rgba(0, 0, 0, 0.2);
+    border: 1px solid #3b3b3b;
+    border-radius: 100px;
+    padding: 10px 20px;
+    background: linear-gradient(130.08deg, #383528 0%, #191919 100%);
+    box-shadow: 0px 20px 40px #00000070;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
 }
 
-.connecte a{
-    color: inherit;
-    text-transform: uppercase;
-    font-size: var(--text-color);
-}
-
-.connecte:hover{
+.menu-button:hover{
     background: var(--main-color);
     transform: scale(1.1);
 }
 
-#menu-button{
-    z-index: 10001;
-    font-size: var(--text-color);
+#menu-icon{
+    z-index: 6;
+    font-size: 28px;
+    margin-left: 10px;
+}
 
+
+/* *************************Style de la section main************************* */
+
+section{
+    padding: 0 10%;
+    display: flex;
+    align-items: center;
+}
+
+.main{
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.main-img{
+    width: 730px;
+    height: 730px;
+}
+
+.main-img img{
+    width: 100%;
+    height: 100vh;
+    object-fit: contain;
+}
+
+.main-text span{
+    border: 1px solid white;
+    border-radius: 100px;
+    background: linear-gradient(130.08deg, #383528 0%, #191919 100%);
+    box-shadow: 0px 20px 40px #00000070;
+    padding: 2px 20px;
+}
+
+.main-text h1{
+    margin-top: 20px;
+    font-size: var(--big-font);
+}
+
+.main-text p{
+    line-height: 1.5rem;
+}
+
+.main-btn{
+   margin-top: 20px;
+}
+
+.main-btn .btn{
+    margin-right: 20px;
 }
