@@ -176,3 +176,22 @@ section{
     background:  var(--text-color);
     border: 2px solid var(--text-color);
 }
+
+
+/* *************************Style de la section des reseax sociaux************************* */
+
+.share{
+    position: absolute;
+    bottom: 3rem;
+    left: 10%;
+    display: flex;
+    align-items: center;
+}
+
+.share p{
+    font-size: 17px;
+    color: var(--text-color);
+    margin-left: 25px;
+}
+
+     
